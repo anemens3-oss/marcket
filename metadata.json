@@ -1,0 +1,6 @@
+{
+  "name": "MARKET X — Telegram Gaming Marketplace",
+  "description": "Премиальный маркетплейс цифровых игровых товаров, скинов CS2 и предметов Dota 2 в Telegram Mini App с оплатой в Telegram Stars (XTR).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

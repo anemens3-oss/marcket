@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --mx-bg: #101010;
+  --mx-surface: #171717;
+  --mx-card: #202020;
+  --mx-elevated: #292929;
+  --mx-border: #333333;
+  --mx-text-primary: #F1F0EC;
+  --mx-text-secondary: #92918C;
+  --mx-accent: #C7A77A;
+  --mx-success: #8FA58D;
+  --mx-error: #C87575;
+}
+
+body {
+  background-color: #101010;
+  color: #F1F0EC;
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  letter-spacing: 0.01em;
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Outfit', 'Manrope', sans-serif;
+  text-wrap: balance;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
